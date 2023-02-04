@@ -11,9 +11,17 @@
 ## Subtitle of my document
 Here is my documentation..!
 
+_Getting started with software documentation_
+
 ## Table creation
 | column 1 | column 2 | column 3|
 --- | --- | ---
+
+> (Blockquote) This can be used to quote information
+
+***
+**(horizontal rule) can be used to draw a horizontal line**
+
 
 ## Image insertion
 
